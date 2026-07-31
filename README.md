@@ -8,7 +8,7 @@ It is a free desktop app for Windows and macOS, designed for digging through a l
 
 Once installed, DiscogsSeek can check for and download updates from inside the app.
 
-![A DiscogsSeek playlist with its current record, player controls, filters and cover view](assets/screenshots/main.png)
+![A DiscogsSeek playlist with its current record, player controls, filters and cover view](assets/screenshots/main.webp)
 
 ## Search Discogs your way
 
@@ -20,12 +20,12 @@ Build a playlist from a Discogs search or bring in something you already use on 
 - Pivot from any result into its artist, label, style, neighbouring year or master release.
 - Import a public Discogs list, your collection, wantlist or a collection folder. Public collections belonging to another user can also be imported when that user allows public access.
 
-![A Discogs search using several specific years, with the in-app explanation beside the selected years](assets/screenshots/search-specific-years.png)
+![A Discogs search using several specific years, with the in-app explanation beside the selected years](assets/screenshots/search-specific-years.webp)
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/search-filters.png" alt="A precise Discogs search using a year range and multiple genres and styles"></td>
-    <td width="50%"><img src="assets/screenshots/discogs-sources.png" alt="Importing a collection folder from Discogs"></td>
+    <td width="50%"><img src="assets/screenshots/search-filters.webp" alt="A precise Discogs search using a year range and multiple genres and styles"></td>
+    <td width="50%"><img src="assets/screenshots/discogs-sources.webp" alt="Importing a collection folder from Discogs"></td>
   </tr>
   <tr>
     <td align="center"><sub>Precise catalogue criteria</sub></td>
@@ -39,7 +39,7 @@ Each track stays connected to the Discogs record it came from. Play the current 
 
 Playback includes seeking, skip controls, volume, fullscreen video, a mini player and optional skipping of unavailable videos. Reopen the app and you can carry on where you left off. Records without an attached video stay in the playlist so they can be reviewed or repaired later.
 
-![The now-playing view with Discogs context, curation controls and the full transport bar](assets/screenshots/listening-session.png)
+![The now-playing view with Discogs context, curation controls and the full transport bar](assets/screenshots/listening-session.webp)
 
 ## Curate while you listen
 
@@ -49,8 +49,8 @@ Choose the dense table, grouped releases or a cover-led view. If the same video 
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/cover-view.png" alt="The cover view with release tracks and bulk actions"></td>
-    <td width="50%"><img src="assets/screenshots/track-actions.png" alt="Track actions for curation, video repair and related Discogs searches"></td>
+    <td width="50%"><img src="assets/screenshots/cover-view.webp" alt="The cover view with release tracks and bulk actions"></td>
+    <td width="50%"><img src="assets/screenshots/track-actions.webp" alt="Track actions for curation, video repair and related Discogs searches"></td>
   </tr>
   <tr>
     <td align="center"><sub>Table, grouped and cover views</sub></td>
@@ -66,8 +66,8 @@ Search every playlist by track, artist, release, label, style or year. Playlist 
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/playlist-management.png" alt="Playlist controls for renaming, pinning, archiving, copying and moving to Trash"></td>
-    <td width="50%"><img src="assets/screenshots/find-across-playlists.png" alt="A track search across every saved playlist"></td>
+    <td width="50%"><img src="assets/screenshots/playlist-management.webp" alt="Playlist controls for renaming, pinning, archiving, copying and moving to Trash"></td>
+    <td width="50%"><img src="assets/screenshots/find-across-playlists.webp" alt="A track search across every saved playlist"></td>
   </tr>
   <tr>
     <td align="center"><sub>Playlist management and recoverable Trash</sub></td>
@@ -75,7 +75,7 @@ Search every playlist by track, artist, release, label, style or year. Playlist 
   </tr>
 </table>
 
-![Playlist insights broken down by the details attached to each Discogs record](assets/screenshots/playlist-insights.png)
+![Playlist insights broken down by the details attached to each Discogs record](assets/screenshots/playlist-insights.webp)
 
 ## Refresh and repair without starting over
 
@@ -85,8 +85,8 @@ Checks can run automatically every day or week, with optional notifications. If 
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/refresh-options.png" alt="Playlist refresh, missing-video and scheduled-check options"></td>
-    <td width="50%"><img src="assets/screenshots/video-repair.png" alt="Repairing a missing playlist video without changing other playlists"></td>
+    <td width="50%"><img src="assets/screenshots/refresh-options.webp" alt="Playlist refresh, missing-video and scheduled-check options"></td>
+    <td width="50%"><img src="assets/screenshots/video-repair.webp" alt="Repairing a missing playlist video without changing other playlists"></td>
   </tr>
   <tr>
     <td align="center"><sub>Refresh, rebuild and scheduled checks</sub></td>
@@ -104,8 +104,8 @@ Backups keep saved playlists, watched state, favourites and notes together. Rest
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/data-export.png" alt="Exporting complete, filtered or selected playlist rows as CSV or JSON"></td>
-    <td width="50%"><img src="assets/screenshots/youtube-export.png" alt="Creating an ordered YouTube playlist from DiscogsSeek"></td>
+    <td width="50%"><img src="assets/screenshots/data-export.webp" alt="Exporting complete, filtered or selected playlist rows as CSV or JSON"></td>
+    <td width="50%"><img src="assets/screenshots/youtube-export.webp" alt="Creating an ordered YouTube playlist from DiscogsSeek"></td>
   </tr>
   <tr>
     <td align="center"><sub>CSV, JSON and copied YouTube links</sub></td>
@@ -113,7 +113,7 @@ Backups keep saved playlists, watched state, favourites and notes together. Rest
   </tr>
 </table>
 
-![Backup and restore controls](assets/screenshots/backups.png)
+![Backup and restore controls](assets/screenshots/backups.webp)
 
 ## A few Discogs limits worth knowing
 
